@@ -11,7 +11,7 @@ import { formatPhone } from "@/lib/format";
 
 export const metadata: Metadata = {
   title: "Tentang",
-  description: "Tentang MEDAL (Media, Event, Dagang & Lapak): fungsi platform, peran Disperindag Kabupaten Sumedang, dan tim pengembang.",
+  description: "Tentang MEDAL (Media, Event, Dagang & Lapak): fungsi platform, peran Disperindag Kabupaten Sumedang, dan tim peneliti.",
 };
 
 const LETTERS = [
@@ -88,7 +88,7 @@ export default async function AboutPage() {
       <section id="tim" className="relative isolate scroll-mt-24 overflow-hidden py-20 sm:py-24">
         <SectionBg variant="mint" />
         <div className="container-page">
-          <Heading kicker="Tim pengembang" title="Tujuh orang di balik MEDAL." sub="Proyek kelompok untuk mendukung digitalisasi UMKM Kabupaten Sumedang." />
+          <Heading kicker="Tim peneliti" title="Tujuh orang di balik MEDAL." sub="Kelompok mahasiswa yang meneliti digitalisasi UMKM dan event di Kabupaten Sumedang, lalu merumuskannya menjadi MEDAL." />
           <RiseGroup className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {TEAM.map((m, i) => (
               <RiseItem key={m.npm + i}>
