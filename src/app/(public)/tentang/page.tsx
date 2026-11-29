@@ -92,14 +92,20 @@ export default async function AboutPage() {
           <RiseGroup className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {TEAM.map((m, i) => (
               <RiseItem key={m.name + i}>
-                <div className="group h-full rounded-[24px] bg-white p-5 ring-1 ring-black/[0.06] transition-[box-shadow,transform] duration-500 hover:-translate-y-1 hover:shadow-[0_24px_50px_-30px_rgba(5,35,26,.4)]">
-                  <div className="relative grid size-14 place-items-center overflow-hidden rounded-2xl bg-brand-900 text-[17px] font-semibold text-brand-300">
-                    {m.photo ? <Image src={m.photo} alt={`Foto ${m.name}`} fill sizes="56px" className="object-cover" /> : initials(m.name)}
+                <div className="group h-full rounded-[24px] bg-white p-3 pb-5 ring-1 ring-black/[0.06] transition-[box-shadow,transform] duration-500 hover:-translate-y-1 hover:shadow-[0_24px_50px_-30px_rgba(5,35,26,.4)]">
+                  <div className="relative grid aspect-[4/5] place-items-center overflow-hidden rounded-[18px] bg-gradient-to-b from-brand-50 to-brand-100">
+                    {m.photo ? (
+                      <Image src={m.photo} alt={`Foto ${m.name}`} fill sizes="(min-width:1024px) 280px, (min-width:640px) 45vw, 90vw" className="object-cover object-top transition-transform duration-700 group-hover:scale-[1.03]" />
+                    ) : (
+                      <span className="display grid size-24 place-items-center rounded-full bg-brand-900 text-[30px] font-semibold text-brand-300">{initials(m.name)}</span>
+                    )}
                   </div>
-                  <h3 className="display mt-5 text-[18px] font-semibold leading-snug text-brand-950">{m.name}</h3>
+                  <div className="px-2">
+                  <h3 className="display mt-4 text-[18px] font-semibold leading-snug text-brand-950">{m.name}</h3>
                   <p className="text-[14px] font-medium text-brand-700">{m.role}</p>
                   {m.npm && <p className="mt-3 inline-flex rounded-full bg-brand-50 px-2.5 py-0.5 font-mono text-xs text-brand-900 ring-1 ring-brand-300/50">{m.npm}</p>}
                   <p className="mt-3 text-[14px] leading-relaxed text-[#5b6b63]">{m.focus}</p>
+                  </div>
                 </div>
               </RiseItem>
             ))}
