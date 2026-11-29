@@ -40,7 +40,7 @@ export async function SiteFooter() {
         </div>
         <p aria-hidden className="display pointer-events-none mt-12 select-none text-center text-[22vw] font-semibold leading-[0.8] tracking-[-0.06em] text-brand-100 lg:text-[15rem]">MEDAL</p>
         <div className="flex flex-col gap-2 border-t border-line pt-6 text-xs text-muted sm:flex-row sm:justify-between">
-          <p>© {new Date().getFullYear()} MEDAL — Media, Event, Dagang &amp; Lapak.</p>
+          <p>MEDAL © 2026 · Pengembangan teknis oleh NATA Space</p>
           <p>Foto: Wikimedia Commons (CC BY/CC BY-SA) · <Link href="/tentang#kredit" className="underline hover:text-primary">kredit</Link></p>
         </div>
       </div>
