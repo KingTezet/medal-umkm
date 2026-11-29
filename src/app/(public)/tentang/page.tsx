@@ -91,14 +91,14 @@ export default async function AboutPage() {
           <Heading kicker="Tim peneliti" title="Tujuh orang di balik MEDAL." sub="Kelompok mahasiswa yang meneliti digitalisasi UMKM dan event di Kabupaten Sumedang, lalu merumuskannya menjadi MEDAL." />
           <RiseGroup className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {TEAM.map((m, i) => (
-              <RiseItem key={m.npm + i}>
+              <RiseItem key={m.name + i}>
                 <div className="group h-full rounded-[24px] bg-white p-5 ring-1 ring-black/[0.06] transition-[box-shadow,transform] duration-500 hover:-translate-y-1 hover:shadow-[0_24px_50px_-30px_rgba(5,35,26,.4)]">
                   <div className="relative grid size-14 place-items-center overflow-hidden rounded-2xl bg-brand-900 text-[17px] font-semibold text-brand-300">
                     {m.photo ? <Image src={m.photo} alt={`Foto ${m.name}`} fill sizes="56px" className="object-cover" /> : initials(m.name)}
                   </div>
                   <h3 className="display mt-5 text-[18px] font-semibold leading-snug text-brand-950">{m.name}</h3>
                   <p className="text-[14px] font-medium text-brand-700">{m.role}</p>
-                  <p className="mt-3 inline-flex rounded-full bg-brand-50 px-2.5 py-0.5 font-mono text-xs text-brand-900 ring-1 ring-brand-300/50">{m.npm}</p>
+                  {m.npm && <p className="mt-3 inline-flex rounded-full bg-brand-50 px-2.5 py-0.5 font-mono text-xs text-brand-900 ring-1 ring-brand-300/50">{m.npm}</p>}
                   <p className="mt-3 text-[14px] leading-relaxed text-[#5b6b63]">{m.focus}</p>
                 </div>
               </RiseItem>
