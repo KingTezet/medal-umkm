@@ -24,7 +24,7 @@ const LINKS = [
   { href: "/daftar/penyelenggara", label: "Ajukan event", sub: "Komunitas, EO, desa & instansi", icon: MegaphoneIcon, tint: "bg-sky-tint text-sky-ink" },
   { href: "/umkm", label: "Direktori UMKM", sub: "Produk lokal terverifikasi", icon: UsersIcon, tint: "bg-[#fdeee9] text-coral" },
   { href: "/cek-status", label: "Cek status pendaftaran", sub: "Berkas hingga nomor stand", icon: SearchStatusIcon, tint: "bg-brand-100 text-brand-800" },
-  { href: "/tentang", label: "Tentang MEDAL", sub: "Program & tim pengembang", icon: InfoIcon, tint: "bg-canvas text-brand-900" },
+  { href: "/tentang", label: "Tentang MEDAL", sub: "Program & tim peneliti", icon: InfoIcon, tint: "bg-canvas text-brand-900" },
 ];
 
 function Blobs() {
