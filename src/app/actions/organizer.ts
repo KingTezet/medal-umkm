@@ -126,7 +126,7 @@ export async function submitEventAction(_: ActionState, fd: FormData): Promise<A
   const { error } = await session.supabase.rpc("submit_event", { p_event_id: id.data });
   if (error) return fail(friendlyError(error));
   revalidatePath("/", "layout");
-  return success("Event diajukan ke Disperindag untuk ditinjau.");
+  return success("Event diajukan ke Diskoperindag untuk ditinjau.");
 }
 
 export async function deleteDraftEventAction(_: ActionState, fd: FormData): Promise<ActionState> {

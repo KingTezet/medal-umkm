@@ -16,18 +16,18 @@ Video ada di folder lokal `demo-videos/` (tidak di-commit karena ukuran). Semua 
 ## Siapa memverifikasi siapa
 
 ```
-Penyelenggara daftar ──► Admin Disperindag: Verifikasi / Minta revisi / Tolak
+Penyelenggara daftar ──► Admin Diskoperindag: Verifikasi / Minta revisi / Tolak
                           (belum terverifikasi = boleh buat draft, belum bisa mengajukan event)
 Penyelenggara ajukan event ──► Admin: Publikasikan / Minta revisi / Tolak  ──► event tampil publik
 
 UMKM daftar stand
    │
-   ├─► Admin Disperindag   : cek berkas legal (NIB/SKU, dokumen)  → Verifikasi / Minta revisi / Tolak
+   ├─► Admin Diskoperindag   : cek berkas legal (NIB/SKU, dokumen)  → Verifikasi / Minta revisi / Tolak
    ├─► Penyelenggara event : seleksi peserta terverifikasi        → Terima / Daftar tunggu / Tolak
-   └─► Admin Disperindag   : pengesahan + nomor stand unik        → Dikonfirmasi (atau tidak disahkan)
+   └─► Admin Diskoperindag   : pengesahan + nomor stand unik        → Dikonfirmasi (atau tidak disahkan)
 ```
 
-Penyelenggara memutuskan **siapa yang ikut event-nya** (terima/tolak). Pemeriksaan **dokumen legal UMKM** tetap dilakukan Admin Disperindag sesuai PRD, karena dokumen bersifat privat dan penyelenggara tidak boleh membukanya. Setiap keputusan meminta konfirmasi, mengirim notifikasi, dan tercatat di audit log.
+Penyelenggara memutuskan **siapa yang ikut event-nya** (terima/tolak). Pemeriksaan **dokumen legal UMKM** tetap dilakukan Admin Diskoperindag sesuai PRD, karena dokumen bersifat privat dan penyelenggara tidak boleh membukanya. Setiap keputusan meminta konfirmasi, mengirim notifikasi, dan tercatat di audit log.
 
 Admin juga menerima notifikasi setiap kali ada penyelenggara atau UMKM baru yang mendaftar. Antrean "Verifikasi penyelenggara" tampil di Overview admin.
 

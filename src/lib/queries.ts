@@ -22,7 +22,7 @@ export interface PublicSettings {
 
 const DEFAULT_SETTINGS: PublicSettings = {
   contact: {
-    agency: "Dinas Perindustrian dan Perdagangan Kabupaten Sumedang",
+    agency: "Dinas Koperasi, UKM, Perdagangan dan Perindustrian Kabupaten Sumedang",
     address: "",
     phone: "",
     whatsapp: "",
@@ -33,7 +33,7 @@ const DEFAULT_SETTINGS: PublicSettings = {
   hero: {
     headline: "Temukan Event. Kembangkan Usaha.",
     subheadline:
-      "MEDAL menghubungkan pelaku UMKM Sumedang dengan penyelenggara event. Pendaftaran stand, verifikasi Disperindag, hingga nomor lapak final — semuanya terpantau dalam satu tempat.",
+      "MEDAL menghubungkan pelaku UMKM Sumedang dengan penyelenggara event. Pendaftaran stand, verifikasi Diskoperindag, hingga nomor lapak final — semuanya terpantau dalam satu tempat.",
   },
 };
 

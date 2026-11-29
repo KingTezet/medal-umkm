@@ -48,7 +48,7 @@ export default async function ApplicationDetailPage({ params, searchParams }: { 
       {a.status === "confirmed" && a.stand_number && (
         <div className="mb-6 flex flex-col gap-4 rounded-xl border border-primary-border bg-primary-soft p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">
           <div>
-          <p className="text-[13px] font-medium text-primary">Hasil akhir · Disahkan Disperindag</p>
+          <p className="text-[13px] font-medium text-primary">Hasil akhir · Disahkan Diskoperindag</p>
           <p className="mt-1 text-sm text-primary-hover">Dikonfirmasi {formatDateTime(a.confirmed_at)}. Simpan nomor ini untuk hari pelaksanaan.</p>
           </div>
           <p className="shrink-0 rounded-lg bg-primary px-4 py-2.5 text-center text-[22px] font-semibold tabular-nums text-white">Stand {a.stand_number}</p>
@@ -64,7 +64,7 @@ export default async function ApplicationDetailPage({ params, searchParams }: { 
 
       {a.status === "revision_required" && (
         <div className="mb-6 space-y-4">
-          <Notice tone="warning" title="Disperindag meminta revisi">{a.admin_note}</Notice>
+          <Notice tone="warning" title="Diskoperindag meminta revisi">{a.admin_note}</Notice>
           <ApplicationForm mode="revise" applicationId={a.id} userId={user.id} defaults={{ products_offered: a.products_offered, application_note: a.application_note, additional_document_path: a.additional_document_path }} />
         </div>
       )}
@@ -77,7 +77,7 @@ export default async function ApplicationDetailPage({ params, searchParams }: { 
             { label: "Produk yang dijual", value: a.products_offered },
             { label: "Catatan pemohon", value: a.application_note },
             { label: "Dokumen tambahan", value: <PrivateDocLink supabase={supabase} bucket={BUCKETS.applicationDocs} path={a.additional_document_path} label="Buka dokumen" /> },
-            { label: "Catatan Disperindag", value: a.admin_note },
+            { label: "Catatan Diskoperindag", value: a.admin_note },
             { label: "Catatan penyelenggara", value: a.organizer_note },
             { label: "Dikirim", value: formatDateTime(a.submitted_at) },
           ]} />

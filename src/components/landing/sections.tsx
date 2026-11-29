@@ -125,7 +125,7 @@ export function Bento({ rows, confirmed, capacity }: { rows: { title: string; st
       <RiseItem className="md:col-span-2">
         <div className="flex h-full flex-col rounded-[28px] bg-white p-7 ring-1 ring-black/[0.06]">
           <span className="grid size-12 place-items-center rounded-2xl bg-sky-tint text-sky-ink"><VerifiedIcon className="size-6" /></span>
-          <h3 className="display mt-6 text-[22px] font-semibold text-brand-950">Diverifikasi Disperindag</h3>
+          <h3 className="display mt-6 text-[22px] font-semibold text-brand-950">Diverifikasi Diskoperindag</h3>
           <p className="mt-2 text-[15px] leading-relaxed text-[#4c5c54]">Event dan berkas diperiksa sebelum tampil atau diteruskan ke penyelenggara.</p>
         </div>
       </RiseItem>
@@ -160,7 +160,7 @@ export function Bento({ rows, confirmed, capacity }: { rows: { title: string; st
 /* ------------------------------------------------------------ stats */
 export function StatsBand({ stats, dark = false }: { stats: { events: number; umkm: number; stands: number; organizers: number }; dark?: boolean }) {
   const items = [
-    { v: stats.events, l: "Event terbit", d: "Disetujui Disperindag" },
+    { v: stats.events, l: "Event terbit", d: "Disetujui Diskoperindag" },
     { v: stats.umkm, l: "UMKM di direktori", d: "Terverifikasi & publik" },
     { v: stats.stands, l: "Stand dikonfirmasi", d: "Nomor lapak final" },
     { v: stats.organizers, l: "Penyelenggara", d: "Profil terverifikasi" },
@@ -230,7 +230,7 @@ export function EventTile({ e }: { e: LandingEvent }) {
 const STEPS = [
   { icon: UserPlusIcon, t: "Buat akun & profil", b: "Isi data usaha dan dokumen legal sekali saja." },
   { icon: EventIcon, t: "Pilih event", b: "Daftar stand pada event yang sedang dibuka." },
-  { icon: DocCheckIcon, t: "Verifikasi & seleksi", b: "Disperindag memeriksa berkas, penyelenggara menyeleksi." },
+  { icon: DocCheckIcon, t: "Verifikasi & seleksi", b: "Diskoperindag memeriksa berkas, penyelenggara menyeleksi." },
   { icon: StandIcon, t: "Nomor stand", b: "Hasil akhir dan nomor lapak tampil di dashboard." },
 ];
 
@@ -306,7 +306,7 @@ export function FinalCta() {
         <div>
           <p className="inline-flex items-center gap-2 text-[13px] text-brand-300"><span className="h-px w-6 bg-brand-300" aria-hidden />Untuk penyelenggara</p>
           <h2 className="display mt-3 text-[34px] font-semibold leading-[1.05] sm:text-[52px]">Punya event untuk UMKM Sumedang?</h2>
-          <p className="mt-4 max-w-lg text-[16px] leading-relaxed text-white/70">Komunitas, EO, desa, dan instansi dapat mengajukan event. Setelah disetujui Disperindag, event tampil publik dan Anda menyeleksi peserta yang berkasnya sudah diperiksa.</p>
+          <p className="mt-4 max-w-lg text-[16px] leading-relaxed text-white/70">Komunitas, EO, desa, dan instansi dapat mengajukan event. Setelah disetujui Diskoperindag, event tampil publik dan Anda menyeleksi peserta yang berkasnya sudah diperiksa.</p>
           <div className="mt-8 flex flex-wrap gap-3">
             <PillLink href="/daftar/penyelenggara" tone="light">Ajukan event</PillLink>
             <PillLink href="/daftar/umkm" tone="ghost">Daftar sebagai UMKM</PillLink>
@@ -316,7 +316,7 @@ export function FinalCta() {
           <Image src="/images/pasar-malam-1.jpg" alt="Deretan stand UMKM pada bazar malam" fill sizes="(min-width:1024px) 30vw, 80vw" className="object-cover" />
           <div className="glass absolute inset-x-4 bottom-4 rounded-2xl p-4 text-brand-950">
             <p className="text-[12px] text-[#5b6b63]">Pengajuan event</p>
-            <p className="display text-[17px] font-semibold">Ditinjau Disperindag → terbit</p>
+            <p className="display text-[17px] font-semibold">Ditinjau Diskoperindag → terbit</p>
           </div>
         </motion.div>
       </div>

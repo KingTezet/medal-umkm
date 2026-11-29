@@ -17,7 +17,7 @@ export default function PrivacyPage() {
       </section>
       <section>
         <h2>Penggunaan data</h2>
-        <p>Data digunakan untuk verifikasi oleh Disperindag Kabupaten Sumedang, proses seleksi peserta oleh penyelenggara event, notifikasi status, dan pelaporan program. MEDAL tidak menjual data pribadi kepada pihak mana pun.</p>
+        <p>Data digunakan untuk verifikasi oleh Diskoperindag Kabupaten Sumedang, proses seleksi peserta oleh penyelenggara event, notifikasi status, dan pelaporan program. MEDAL tidak menjual data pribadi kepada pihak mana pun.</p>
       </section>
       <section>
         <h2>Apa yang tampil ke publik</h2>
@@ -25,7 +25,7 @@ export default function PrivacyPage() {
       </section>
       <section>
         <h2>Akses penyelenggara</h2>
-        <p>Penyelenggara hanya dapat melihat ringkasan data usaha yang mendaftar ke event miliknya setelah berkas diverifikasi Disperindag. Penyelenggara tidak memiliki akses ke dokumen legal UMKM.</p>
+        <p>Penyelenggara hanya dapat melihat ringkasan data usaha yang mendaftar ke event miliknya setelah berkas diverifikasi Diskoperindag. Penyelenggara tidak memiliki akses ke dokumen legal UMKM.</p>
       </section>
       <section>
         <h2>Keamanan</h2>
@@ -33,7 +33,7 @@ export default function PrivacyPage() {
       </section>
       <section>
         <h2>Hak Anda</h2>
-        <p>Anda dapat memperbarui data profil kapan saja, menonaktifkan publikasi profil, dan meminta penghapusan akun dengan menghubungi Disperindag. Masa retensi dokumen mengikuti kebijakan Disperindag yang berlaku.</p>
+        <p>Anda dapat memperbarui data profil kapan saja, menonaktifkan publikasi profil, dan meminta penghapusan akun dengan menghubungi Diskoperindag. Masa retensi dokumen mengikuti kebijakan Diskoperindag yang berlaku.</p>
       </section>
     </LegalPage>
   );

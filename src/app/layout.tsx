@@ -16,9 +16,9 @@ export const metadata: Metadata = {
     template: "%s · MEDAL Sumedang",
   },
   description:
-    "MEDAL menghubungkan pelaku UMKM Kabupaten Sumedang dengan penyelenggara event: temukan event, daftar stand, verifikasi Disperindag, hingga nomor lapak final.",
+    "MEDAL menghubungkan pelaku UMKM Kabupaten Sumedang dengan penyelenggara event: temukan event, daftar stand, verifikasi Diskoperindag, hingga nomor lapak final.",
   applicationName: "MEDAL",
-  keywords: ["UMKM Sumedang", "event Sumedang", "bazar", "stand UMKM", "Disperindag Sumedang", "MEDAL"],
+  keywords: ["UMKM Sumedang", "event Sumedang", "bazar", "stand UMKM", "Diskoperindag Sumedang", "MEDAL"],
   openGraph: {
     type: "website",
     locale: "id_ID",

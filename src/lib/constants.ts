@@ -31,7 +31,7 @@ export const ORGANIZATION_TYPES: Record<OrganizationType, string> = {
 export const ROLE_LABEL: Record<UserRole, string> = {
   umkm: "Pelaku UMKM",
   organizer: "Penyelenggara",
-  admin: "Admin Disperindag",
+  admin: "Admin Diskoperindag",
 };
 
 export type Tone = "neutral" | "info" | "success" | "warning" | "danger" | "gold" | "verified";

@@ -66,7 +66,7 @@ function MobileHero({ stats }: { stats: HeroStats }) {
           Media · Event · Dagang &amp; Lapak
         </motion.p>
         <motion.p initial={reduce ? false : { opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.4, duration: 0.7, ease: EASE }} className="mt-3 max-w-[18rem] text-[15px] leading-relaxed text-[#4c5c54]">
-          Portal event &amp; stand UMKM Kabupaten Sumedang, diverifikasi Disperindag.
+          Portal event &amp; stand UMKM Kabupaten Sumedang, diverifikasi Diskoperindag.
         </motion.p>
 
         <motion.div initial={reduce ? false : { opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.5, duration: 0.7, ease: EASE }} className="mt-5 flex w-full max-w-sm divide-x divide-black/[0.06] rounded-2xl bg-white/90 py-3 shadow-[0_12px_30px_-20px_rgba(47,111,168,.5)] ring-1 ring-black/[0.05] backdrop-blur">
@@ -132,7 +132,7 @@ function DesktopHero({ headline, subheadline, stats, thumbs }: { headline: strin
       <div className="container-page text-center">
         <motion.p {...pop(0)} className="mx-auto inline-flex items-center gap-2 rounded-full bg-white/80 py-1.5 pl-1.5 pr-4 text-[13px] font-medium text-brand-900 ring-1 ring-black/[0.06] backdrop-blur">
           <span className="rounded-full bg-brand-900 px-2.5 py-0.5 text-[11px] font-semibold text-white">Resmi</span>
-          Bersama Disperindag Kabupaten Sumedang
+          Bersama Diskoperindag Kabupaten Sumedang
         </motion.p>
         <h1 className="display mx-auto mt-7 max-w-4xl text-[56px] font-semibold leading-[1.02] text-brand-950 lg:text-[76px]">
           <BlurWords text={first.endsWith(".") ? first : `${first}.`} delay={0.1} />
@@ -221,7 +221,7 @@ function DesktopHero({ headline, subheadline, stats, thumbs }: { headline: strin
             <p className="text-left text-[13px] leading-tight text-[#4c5c54]">
               <Counter value={stats.umkm} className="display text-[18px] font-semibold text-brand-950" /> UMKM terverifikasi
               <br />
-              <span className="inline-flex items-center gap-1 text-brand-700"><VerifiedIcon className="size-4" /> diperiksa Disperindag</span>
+              <span className="inline-flex items-center gap-1 text-brand-700"><VerifiedIcon className="size-4" /> diperiksa Diskoperindag</span>
             </p>
           </motion.div>
         </motion.div>

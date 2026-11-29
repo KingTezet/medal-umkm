@@ -29,7 +29,7 @@ export async function loginAction(_: ActionState, formData: FormData): Promise<A
   if (!profile) return fail("Profil akun tidak ditemukan. Hubungi admin.");
   if (profile.account_status === "suspended") {
     await supabase.auth.signOut();
-    return fail("Akun Anda sedang ditangguhkan. Hubungi Disperindag.");
+    return fail("Akun Anda sedang ditangguhkan. Hubungi Diskoperindag.");
   }
   const next = safeNextPath(String(formData.get("next") ?? ""));
   const home = dashboardPathFor(profile.role);

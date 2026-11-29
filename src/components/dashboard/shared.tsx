@@ -79,7 +79,7 @@ export function ApplicationTimeline({ status, history }: { status: ApplicationSt
 
 export function HistoryList({ items }: { items: { id: number; to_status: ApplicationStatus; note: string | null; created_at: string; actor_role: string | null }[] }) {
   if (!items.length) return <p className="text-sm text-muted">Belum ada riwayat.</p>;
-  const actor: Record<string, string> = { umkm: "Pemohon", organizer: "Penyelenggara", admin: "Disperindag" };
+  const actor: Record<string, string> = { umkm: "Pemohon", organizer: "Penyelenggara", admin: "Diskoperindag" };
   return (
     <ol className="space-y-4">
       {[...items].reverse().map((h) => (

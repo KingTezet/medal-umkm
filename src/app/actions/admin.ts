@@ -11,7 +11,7 @@ async function admin() {
   return getActionSession("admin");
 }
 
-const DENIED = "Akses ditolak. Hanya Admin Disperindag.";
+const DENIED = "Akses ditolak. Hanya Admin Diskoperindag.";
 
 export async function reviewEventAction(_: ActionState, fd: FormData): Promise<ActionState> {
   const s = await admin();

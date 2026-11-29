@@ -41,7 +41,7 @@ export default async function AdminHome() {
 
   return (
     <>
-      <PageHeader eyebrow="Admin Disperindag" title="Dashboard operasional" description="Seluruh angka berasal langsung dari database MEDAL." />
+      <PageHeader eyebrow="Admin Diskoperindag" title="Dashboard operasional" description="Seluruh angka berasal langsung dari database MEDAL." />
       <div className="grid grid-cols-2 gap-3 sm:gap-4 xl:grid-cols-3">
         <StatCard accent label="Event menunggu review" value={s.events_pending ?? 0} icon={<CalendarClock className="size-5" />} />
         <StatCard label="Berkas perlu verifikasi" value={s.applications_to_verify ?? 0} icon={<ClipboardCheck className="size-5" />} />

@@ -19,7 +19,7 @@ export function Hero({ headline, subheadline }: { headline: string; subheadline:
       <div className="container-page grid items-center gap-8 py-10 sm:py-14 lg:grid-cols-[1.05fr_1fr] lg:gap-14 lg:py-20">
         <div>
           <motion.p {...up(0)} className="inline-flex items-center gap-1.5 rounded-md bg-primary-soft px-2.5 py-1 text-[13px] font-medium text-primary">
-            <ShieldCheck className="size-4" aria-hidden /> Bersama Disperindag Kabupaten Sumedang
+            <ShieldCheck className="size-4" aria-hidden /> Bersama Diskoperindag Kabupaten Sumedang
           </motion.p>
           <motion.h1 {...up(0.06)} className="mt-5 text-[34px] font-semibold leading-[1.1] tracking-[-0.025em] text-ink sm:text-[44px] lg:text-[52px]">
             {headline}

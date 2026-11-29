@@ -37,7 +37,7 @@ export function ApplicationForm({
       <Card className="space-y-4">
         <Checkbox name="truth" label="Saya menyatakan bahwa data usaha dan dokumen yang saya kirim adalah benar dan dapat dipertanggungjawabkan." />
         {fe.truth && <p className="text-[13px] text-danger">{fe.truth[0]}</p>}
-        <Checkbox name="agree" label={<>Saya menyetujui <Link href="/syarat-ketentuan" target="_blank" className="font-semibold text-emerald underline">ketentuan seleksi</Link>, termasuk bahwa nomor stand final ditetapkan oleh Disperindag.</>} />
+        <Checkbox name="agree" label={<>Saya menyetujui <Link href="/syarat-ketentuan" target="_blank" className="font-semibold text-emerald underline">ketentuan seleksi</Link>, termasuk bahwa nomor stand final ditetapkan oleh Diskoperindag.</>} />
         {fe.agree && <p className="text-[13px] text-danger">{fe.agree[0]}</p>}
       </Card>
       <FormMessage state={state} />

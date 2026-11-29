@@ -1,6 +1,6 @@
 # MEDAL — Media, Event, Dagang & Lapak
 
-Platform event & direktori UMKM Kabupaten Sumedang. Menghubungkan **pelaku UMKM** dengan **penyelenggara event**, dikelola **Admin Disperindag**. Bukan marketplace — fokus pada informasi event, pendaftaran stand, verifikasi, seleksi, dan nomor lapak final.
+Platform event & direktori UMKM Kabupaten Sumedang. Menghubungkan **pelaku UMKM** dengan **penyelenggara event**, dikelola **Admin Diskoperindag**. Bukan marketplace — fokus pada informasi event, pendaftaran stand, verifikasi, seleksi, dan nomor lapak final.
 
 - Spesifikasi: [`docs/PRD_Platform_UMKM_Sumedang.md`](docs/PRD_Platform_UMKM_Sumedang.md)
 - Rencana & status: [`docs/IMPLEMENTATION_PLAN.md`](docs/IMPLEMENTATION_PLAN.md)
@@ -18,7 +18,7 @@ Next.js 16 (App Router, TypeScript strict) · Tailwind CSS v4 · Motion (animasi
 | Publik | Beranda (mobile ala link-in-bio), daftar & detail event, direktori UMKM, tentang kami + tim |
 | UMKM | Registrasi, profil usaha + dokumen privat, daftar stand, timeline status, revisi, batal, notifikasi |
 | Penyelenggara | Profil organisasi, draft & ajukan event + proposal PDF, seleksi peserta terverifikasi, ekspor CSV |
-| Admin Disperindag | Review/publish event, verifikasi UMKM/penyelenggara/berkas, pengesahan + nomor stand atomik, kategori, konten, pengguna, audit log |
+| Admin Diskoperindag | Review/publish event, verifikasi UMKM/penyelenggara/berkas, pengesahan + nomor stand atomik, kategori, konten, pengguna, audit log |
 
 Keamanan: RLS di semua tabel, transisi status hanya lewat RPC `SECURITY DEFINER` dengan `search_path` kosong, trigger penjaga kolom role/status, view publik tanpa PII, storage berbasis folder `{user_id}/…`, signed URL 5 menit.
 

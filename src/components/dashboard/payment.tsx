@@ -32,7 +32,7 @@ export async function UmkmPaymentPanel({ supabase, app, userId }: { supabase: SB
         <StatusBadge map={PAYMENT_STATUS} status={app.payment_status} />
       </div>
       {app.payment_status === "rejected" && app.payment_note && <Notice tone="danger" title="Bukti transfer ditolak penyelenggara">{app.payment_note}</Notice>}
-      {app.payment_status === "verified" && <Notice tone="success" title="Pembayaran lunas">Diverifikasi penyelenggara {formatDateTime(app.payment_verified_at)}. Menunggu pengesahan & nomor stand dari Disperindag.</Notice>}
+      {app.payment_status === "verified" && <Notice tone="success" title="Pembayaran lunas">Diverifikasi penyelenggara {formatDateTime(app.payment_verified_at)}. Menunggu pengesahan & nomor stand dari Diskoperindag.</Notice>}
       {info && (
         <div className="grid gap-px overflow-hidden rounded-[18px] bg-black/[0.06] ring-1 ring-black/[0.06] sm:grid-cols-2">
           <div className="bg-brand-900 p-5 text-white sm:row-span-2">

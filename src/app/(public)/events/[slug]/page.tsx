@@ -109,7 +109,7 @@ export default async function EventDetailPage({ params }: { params: Params }) {
             <div className="mt-4 h-1.5 overflow-hidden rounded-full bg-surface-muted" role="progressbar" aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100} aria-label="Stand terkonfirmasi">
               <div className="h-full rounded-full bg-primary" style={{ width: `${pct}%` }} />
             </div>
-            <p className="mt-2 text-xs text-muted">{e.confirmed_count ?? 0} stand dikonfirmasi Disperindag</p>
+            <p className="mt-2 text-xs text-muted">{e.confirmed_count ?? 0} stand dikonfirmasi Diskoperindag</p>
             <div className="mt-4 flex items-center justify-between rounded-2xl bg-brand-50 px-4 py-3 ring-1 ring-brand-300/50">
               <span className="text-[13px] text-brand-900">Biaya stand</span>
               <span className="display text-[18px] font-semibold text-brand-950">{formatRupiah(e.stand_fee)}</span>

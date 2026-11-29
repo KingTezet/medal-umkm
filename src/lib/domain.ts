@@ -122,7 +122,7 @@ export interface TimelineStep {
 }
 
 export function applicationTimeline(status: ApplicationStatus, rejectedStage?: "verification" | "selection" | "final"): TimelineStep[] {
-  const labels = ["Berkas diterima", "Verifikasi Disperindag", "Seleksi penyelenggara", "Hasil akhir & nomor stand"];
+  const labels = ["Berkas diterima", "Verifikasi Diskoperindag", "Seleksi penyelenggara", "Hasil akhir & nomor stand"];
   const keys = ["received", "verification", "selection", "final"];
   let current = 0;
   let failedAt: number | null = null;

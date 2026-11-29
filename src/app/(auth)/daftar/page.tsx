@@ -38,7 +38,7 @@ export default function RegisterChoicePage() {
       <p className="mt-8 text-center text-sm text-muted">
         Sudah punya akun? <Link href="/login" className="font-semibold text-emerald hover:underline">Masuk</Link>
       </p>
-      <p className="mt-3 text-center text-xs text-muted">Akun Admin Disperindag tidak tersedia melalui pendaftaran publik.</p>
+      <p className="mt-3 text-center text-xs text-muted">Akun Admin Diskoperindag tidak tersedia melalui pendaftaran publik.</p>
     </AuthShell>
   );
 }

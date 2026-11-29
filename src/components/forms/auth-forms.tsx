@@ -160,7 +160,7 @@ export function RegisterOrganizerForm() {
         <Field label="Deskripsi (opsional)" name="description" errors={fe.description}>
           {(p) => <Textarea {...p} name="description" maxLength={2000} />}
         </Field>
-        <Notice tone="info">Dokumen legal organisasi diunggah di menu Profil Organisasi. Pengajuan event dapat dikirim setelah profil diverifikasi Disperindag.</Notice>
+        <Notice tone="info">Dokumen legal organisasi diunggah di menu Profil Organisasi. Pengajuan event dapat dikirim setelah profil diverifikasi Diskoperindag.</Notice>
       </fieldset>
       <Checkbox name="agree" label={<>Saya menyetujui <Link href="/syarat-ketentuan" target="_blank" className="font-semibold text-emerald underline">Syarat &amp; Ketentuan</Link> dan <Link href="/kebijakan-privasi" target="_blank" className="font-semibold text-emerald underline">Kebijakan Privasi</Link> MEDAL.</>} />
       {fe.agree && <p className="-mt-6 text-[13px] text-danger">{fe.agree[0]}</p>}

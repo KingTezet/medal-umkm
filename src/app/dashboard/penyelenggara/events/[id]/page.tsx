@@ -44,18 +44,18 @@ export default async function Page({ params, searchParams }: { params: Promise<{
           <StatusBadge map={EVENT_STATUS} status={e.status} />
           {e.status === "published" && <ButtonLink href={`/events/${e.slug}`} variant="outline" size="sm" target="_blank">Halaman publik</ButtonLink>}
           {["published", "completed"].includes(e.status) && <ButtonLink href={`/dashboard/penyelenggara/events/${e.id}/peserta`} size="sm">Kelola peserta</ButtonLink>}
-          {editable && verified && <ActionDialog action={submitEventAction} hidden={{ event_id: e.id }} trigger="Ajukan ke Disperindag" title="Ajukan event?" description="Pastikan data dan proposal sudah benar. Event tidak dapat diubah selama ditinjau." confirmLabel="Ajukan" />}
+          {editable && verified && <ActionDialog action={submitEventAction} hidden={{ event_id: e.id }} trigger="Ajukan ke Diskoperindag" title="Ajukan event?" description="Pastikan data dan proposal sudah benar. Event tidak dapat diubah selama ditinjau." confirmLabel="Ajukan" />}
           {e.status === "draft" && <ActionDialog action={deleteDraftEventAction} hidden={{ event_id: e.id }} trigger="Hapus draft" triggerVariant="danger-outline" title="Hapus draft?" description="Draft yang dihapus tidak dapat dikembalikan." confirmLabel="Hapus" confirmVariant="danger" />}
         </>}
       />
       <div className="mb-6 space-y-3">
         {sp.saved === "draft" && <Notice tone="success">Draft tersimpan.</Notice>}
-        {sp.saved === "submitted" && <Notice tone="success" title="Event diajukan">Disperindag akan meninjau pengajuan Anda. Anda akan menerima notifikasi hasilnya.</Notice>}
+        {sp.saved === "submitted" && <Notice tone="success" title="Event diajukan">Diskoperindag akan meninjau pengajuan Anda. Anda akan menerima notifikasi hasilnya.</Notice>}
         {sp.error && <Notice tone="danger" title="Pengajuan belum terkirim">{sp.error}</Notice>}
-        {e.status === "revision_required" && <Notice tone="warning" title="Disperindag meminta revisi">{e.review_note}</Notice>}
+        {e.status === "revision_required" && <Notice tone="warning" title="Diskoperindag meminta revisi">{e.review_note}</Notice>}
         {e.status === "rejected" && <Notice tone="danger" title="Pengajuan ditolak">{e.review_note}</Notice>}
         {e.status === "cancelled" && <Notice tone="danger" title="Event dibatalkan">{e.review_note}</Notice>}
-        {e.status === "pending_review" && <Notice tone="info">Event sedang ditinjau Disperindag dan tidak dapat diubah.</Notice>}
+        {e.status === "pending_review" && <Notice tone="info">Event sedang ditinjau Diskoperindag dan tidak dapat diubah.</Notice>}
         {editable && !verified && <Notice tone="warning">Profil organisasi belum diverifikasi. Anda dapat menyimpan draft, tetapi belum dapat mengajukan.</Notice>}
       </div>
 

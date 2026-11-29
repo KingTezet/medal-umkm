@@ -37,7 +37,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<Rec
           ))}
         </DataTable>
       ) : (
-        <EmptyState title="Belum ada event" description="Buat draft event, unggah proposal, lalu ajukan ke Disperindag." action={<ButtonLink href="/dashboard/penyelenggara/events/new">Ajukan event</ButtonLink>} />
+        <EmptyState title="Belum ada event" description="Buat draft event, unggah proposal, lalu ajukan ke Diskoperindag." action={<ButtonLink href="/dashboard/penyelenggara/events/new">Ajukan event</ButtonLink>} />
       )}
     </>
   );

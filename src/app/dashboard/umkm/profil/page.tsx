@@ -28,7 +28,7 @@ export default async function BusinessProfilePage() {
         </>}
       />
       {bp.verification_note && bp.verification_status !== "verified" && (
-        <div className="mb-6"><Notice tone={bp.verification_status === "rejected" ? "danger" : "warning"} title="Catatan Disperindag">{bp.verification_note}</Notice></div>
+        <div className="mb-6"><Notice tone={bp.verification_status === "rejected" ? "danger" : "warning"} title="Catatan Diskoperindag">{bp.verification_note}</Notice></div>
       )}
       <BusinessProfileForm profile={bp} categories={categories} userId={user.id} products={asProducts(bp.products)} gallery={asStringArray(bp.gallery_paths)} />
     </>

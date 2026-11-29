@@ -11,12 +11,12 @@ import { formatPhone } from "@/lib/format";
 
 export const metadata: Metadata = {
   title: "Tentang",
-  description: "Tentang MEDAL (Media, Event, Dagang & Lapak): fungsi platform, peran Disperindag Kabupaten Sumedang, dan tim peneliti.",
+  description: "Tentang MEDAL (Media, Event, Dagang & Lapak): fungsi platform, peran Diskoperindag Kabupaten Sumedang, dan tim peneliti.",
 };
 
 const LETTERS = [
   { l: "M", word: "Media", body: "Etalase usaha dan produk lokal melalui direktori terverifikasi." },
-  { l: "E", word: "Event", body: "Informasi bazar, festival, dan pameran yang disetujui Disperindag." },
+  { l: "E", word: "Event", body: "Informasi bazar, festival, dan pameran yang disetujui Diskoperindag." },
   { l: "D", word: "Dagang", body: "Peluang pasar baru bagi UMKM di seluruh kecamatan." },
   { l: "AL", word: "& Lapak", body: "Pendaftaran stand transparan hingga nomor lapak final." },
 ];
@@ -24,7 +24,7 @@ const LETTERS = [
 const ROLES = [
   { icon: StoreIcon, tint: "bg-brand-100 text-brand-800", title: "Pelaku UMKM", body: "Membuat profil usaha, mendaftar stand, melengkapi dokumen, dan memantau status." },
   { icon: MegaphoneIcon, tint: "bg-sky-tint text-sky-ink", title: "Penyelenggara event", body: "Mengajukan event, menyeleksi peserta yang lolos verifikasi, dan mengekspor rekap." },
-  { icon: VerifiedIcon, tint: "bg-[#fdeee9] text-coral", title: "Disperindag Sumedang", body: "Memverifikasi akun dan berkas, memublikasikan event, serta mengesahkan nomor stand." },
+  { icon: VerifiedIcon, tint: "bg-[#fdeee9] text-coral", title: "Diskoperindag Sumedang", body: "Memverifikasi akun dan berkas, memublikasikan event, serta mengesahkan nomor stand." },
 ];
 
 const initials = (name: string) => name.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]?.toUpperCase()).join("");
@@ -33,7 +33,7 @@ export default async function AboutPage() {
   const { contact } = await getPublicSettings();
   return (
     <>
-      <PageHero eyebrow="Tentang" title={<>Satu pintu untuk UMKM Sumedang <span className="text-brand-700">tampil di event.</span></>} description="MEDAL mempertemukan pelaku UMKM dengan penyelenggara event, dikelola bersama Dinas Perindustrian dan Perdagangan Kabupaten Sumedang." />
+      <PageHero eyebrow="Tentang" title={<>Satu pintu untuk UMKM Sumedang <span className="text-brand-700">tampil di event.</span></>} description="MEDAL mempertemukan pelaku UMKM dengan penyelenggara event, dikelola bersama Dinas Koperasi, UKM, Perdagangan dan Perindustrian Kabupaten Sumedang." />
 
       <section className="relative isolate py-20 sm:py-24">
         <SectionBg variant="dots-right" />

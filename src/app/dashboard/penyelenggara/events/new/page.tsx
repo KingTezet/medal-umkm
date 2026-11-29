@@ -15,7 +15,7 @@ export default async function Page() {
   return (
     <>
       <Breadcrumb items={[{ label: "Event saya", href: "/dashboard/penyelenggara/events" }, { label: "Ajukan event" }]} />
-      <PageHeader eyebrow="Pengajuan event" title="Ajukan event baru" description="Simpan sebagai draft kapan saja. Event tampil publik setelah disetujui Disperindag." />
+      <PageHeader eyebrow="Pengajuan event" title="Ajukan event baru" description="Simpan sebagai draft kapan saja. Event tampil publik setelah disetujui Diskoperindag." />
       <EventForm categories={categories} userId={user.id} canSubmit={org?.verification_status === "verified"} />
     </>
   );

@@ -28,7 +28,7 @@ export function AuthShell({ title, description, children, image = "/images/p-ker
           <Image src={image} alt="" fill priority sizes="45vw" className="object-cover" />
           <div className="absolute inset-0 bg-gradient-to-t from-brand-950/70 via-transparent to-transparent" aria-hidden />
           <div className="glass absolute inset-x-6 bottom-6 rounded-3xl p-5">
-            <p className="flex items-center gap-2 text-[13px] font-medium text-brand-700"><VerifiedIcon className="size-4" /> Diverifikasi Disperindag Sumedang</p>
+            <p className="flex items-center gap-2 text-[13px] font-medium text-brand-700"><VerifiedIcon className="size-4" /> Diverifikasi Diskoperindag Sumedang</p>
             <p className="display mt-1 text-[22px] font-semibold leading-tight text-brand-950">Satu profil usaha, banyak peluang lapak.</p>
           </div>
         </div>

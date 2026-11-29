@@ -37,7 +37,7 @@ export default async function ApplyPage({ params }: { params: Promise<{ id: stri
   } else if (state !== "open") {
     block = <Notice tone="warning" title={REGISTRATION_LABEL[state]}>{state === "upcoming" ? `Pendaftaran dibuka ${formatDateTime(event.registration_opens_at)}.` : "Event ini tidak menerima pendaftaran saat ini."}</Notice>;
   } else if (bp?.verification_status === "rejected") {
-    block = <Notice tone="danger" title="Profil usaha ditolak">Hubungi Disperindag untuk informasi lebih lanjut.</Notice>;
+    block = <Notice tone="danger" title="Profil usaha ditolak">Hubungi Diskoperindag untuk informasi lebih lanjut.</Notice>;
   } else if (missing.length) {
     block = (
       <Notice tone="warning" title="Lengkapi profil usaha terlebih dahulu">

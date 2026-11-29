@@ -208,10 +208,10 @@ export function EventForm({ event, categories, userId, canSubmit }: { event?: EV
         <FormMessage state={state} />
         <Button type="submit" name="intent" value="draft" variant="outline" disabled={pending}>Simpan draft</Button>
         <SubmitButton pending={pending} name="intent" value="submit" disabled={!canSubmit} title={canSubmit ? undefined : "Profil organisasi harus diverifikasi terlebih dahulu"}>
-          Simpan &amp; ajukan ke Disperindag
+          Simpan &amp; ajukan ke Diskoperindag
         </SubmitButton>
       </div>
-      {!canSubmit && <p className="text-right text-xs text-muted">Pengajuan aktif setelah profil organisasi diverifikasi Disperindag. Anda tetap dapat menyimpan draft.</p>}
+      {!canSubmit && <p className="text-right text-xs text-muted">Pengajuan aktif setelah profil organisasi diverifikasi Diskoperindag. Anda tetap dapat menyimpan draft.</p>}
     </form>
   );
 }

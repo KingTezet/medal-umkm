@@ -10,7 +10,7 @@ export default async function Page() {
   const { contact } = await getPublicSettings();
   return (
     <>
-      <PageHeader eyebrow="Pengaturan" title="Identitas & kontak Disperindag" description="Ditampilkan di footer dan halaman Tentang. Jangan simpan data rahasia di sini." />
+      <PageHeader eyebrow="Pengaturan" title="Identitas & kontak Diskoperindag" description="Ditampilkan di footer dan halaman Tentang. Jangan simpan data rahasia di sini." />
       <ContactForm contact={contact} />
     </>
   );

@@ -71,7 +71,7 @@ export function BusinessProfileForm({ profile, categories, userId, products: ini
 
       <Card className="space-y-5">
         <h2 className="display text-[20px] font-semibold leading-tight text-brand-950">Legalitas</h2>
-        <p className="-mt-3 text-sm text-muted">Isi NIB dan/atau unggah surat keterangan usaha. Dokumen bersifat privat dan hanya dapat dilihat Anda serta Disperindag.</p>
+        <p className="-mt-3 text-sm text-muted">Isi NIB dan/atau unggah surat keterangan usaha. Dokumen bersifat privat dan hanya dapat dilihat Anda serta Diskoperindag.</p>
         <Field label="NIB (13 digit)" name="nib" errors={fe.nib}>
           {(p) => <Input {...p} name="nib" inputMode="numeric" maxLength={13} defaultValue={profile.nib ?? ""} />}
         </Field>
@@ -110,7 +110,7 @@ export function BusinessProfileForm({ profile, categories, userId, products: ini
 
       <Card className="space-y-4">
         <h2 className="display text-[20px] font-semibold leading-tight text-brand-950">Privasi</h2>
-        <Checkbox name="is_public" defaultChecked={profile.is_public} label={<><strong>Tampilkan profil di direktori publik.</strong> Profil hanya tampil setelah diverifikasi Disperindag.</>} />
+        <Checkbox name="is_public" defaultChecked={profile.is_public} label={<><strong>Tampilkan profil di direktori publik.</strong> Profil hanya tampil setelah diverifikasi Diskoperindag.</>} />
         <Checkbox name="show_whatsapp" defaultChecked={profile.show_whatsapp} label={<><strong>Tampilkan nomor WhatsApp</strong> pada profil publik agar calon pembeli dapat menghubungi.</>} />
       </Card>
 

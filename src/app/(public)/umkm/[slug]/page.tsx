@@ -47,7 +47,7 @@ export default async function UmkmDetailPage({ params }: { params: Params }) {
           <h1 className="mt-1 display text-[32px] font-semibold leading-[1.05] text-brand-950 sm:text-[44px]">{u.business_name}</h1>
           <p className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-muted">
             <span className="flex items-center gap-1.5"><MapPin className="size-4" aria-hidden />{[u.village, u.district, "Sumedang"].filter(Boolean).join(", ")}</span>
-            <span className="flex items-center gap-1.5 text-primary"><VerifiedIcon className="size-4" />Terverifikasi Disperindag</span>
+            <span className="flex items-center gap-1.5 text-primary"><VerifiedIcon className="size-4" />Terverifikasi Diskoperindag</span>
           </p>
 
           <Reveal className="mt-8">

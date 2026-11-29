@@ -19,7 +19,7 @@ export async function SiteFooter() {
         <div className="grid gap-10 md:grid-cols-[1.4fr_repeat(3,1fr)]">
           <div className="max-w-xs">
             <Wordmark />
-            <p className="mt-4 text-sm leading-relaxed text-muted">Satu pintu informasi event dan pendaftaran stand UMKM Kabupaten Sumedang, dikelola bersama Disperindag.</p>
+            <p className="mt-4 text-sm leading-relaxed text-muted">Satu pintu informasi event dan pendaftaran stand UMKM Kabupaten Sumedang, dikelola bersama Diskoperindag.</p>
             <ul className="mt-5 space-y-2 text-sm text-muted">
               <li className="flex gap-2"><MapPin className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden /><span>{contact.agency}{contact.address ? `, ${contact.address}` : ""}</span></li>
               {contact.phone && <li className="flex gap-2"><Phone className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden />{formatPhone(contact.phone)}</li>}

@@ -92,7 +92,7 @@ const NAV: Record<UserRole, NavGroup[]> = {
   ],
 };
 
-const ROLE_TITLE: Record<UserRole, string> = { umkm: "Pelaku UMKM", organizer: "Penyelenggara", admin: "Admin Disperindag" };
+const ROLE_TITLE: Record<UserRole, string> = { umkm: "Pelaku UMKM", organizer: "Penyelenggara", admin: "Admin Diskoperindag" };
 
 function matches(pathname: string, item: NavItem) {
   return item.exact ? pathname === item.href : pathname === item.href || pathname.startsWith(item.href + "/");

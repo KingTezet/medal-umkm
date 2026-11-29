@@ -13,7 +13,7 @@ export default async function Page() {
   return (
     <>
       <PageHeader eyebrow="Profil organisasi" title={org.organization_name} action={<StatusBadge map={VERIFICATION_STATUS} status={org.verification_status} />} />
-      {org.verification_note && org.verification_status !== "verified" && <div className="mb-6"><Notice tone="warning" title="Catatan Disperindag">{org.verification_note}</Notice></div>}
+      {org.verification_note && org.verification_status !== "verified" && <div className="mb-6"><Notice tone="warning" title="Catatan Diskoperindag">{org.verification_note}</Notice></div>}
       <OrganizerProfileForm profile={org} userId={user.id} />
     </>
   );

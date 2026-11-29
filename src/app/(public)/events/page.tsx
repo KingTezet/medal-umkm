@@ -13,7 +13,7 @@ import { cn } from "@/lib/cn";
 
 export const metadata: Metadata = {
   title: "Event & Bazar",
-  description: "Daftar event, bazar, festival, dan pameran UMKM di Kabupaten Sumedang yang telah disetujui Disperindag.",
+  description: "Daftar event, bazar, festival, dan pameran UMKM di Kabupaten Sumedang yang telah disetujui Diskoperindag.",
 };
 
 const FILTERS: { key: EventFilter; label: string }[] = [
@@ -45,7 +45,7 @@ export default async function EventsPage({ searchParams }: { searchParams: SP })
 
   return (
     <>
-      <PageHero eyebrow="Event" title="Event & bazar UMKM" description="Semua event telah disetujui Disperindag Kabupaten Sumedang. Daftar stand dari halaman detail event." />
+      <PageHero eyebrow="Event" title="Event & bazar UMKM" description="Semua event telah disetujui Diskoperindag Kabupaten Sumedang. Daftar stand dari halaman detail event." />
       <section className="container-page py-8 sm:py-10">
         <FilterBar q={params.q} placeholder="Cari nama event, lokasi, atau penyelenggara" activeCount={activeCount} hidden={{ status: filter === "all" ? undefined : filter }}>
           <FilterSelect label="Kategori" name="category" defaultValue={params.category} options={[{ value: "", label: "Semua kategori" }, ...categories.map((c) => ({ value: c.name, label: c.name }))]} />
@@ -73,7 +73,7 @@ export default async function EventsPage({ searchParams }: { searchParams: SP })
               ))}
             </Stagger>
           ) : (
-            <EmptyState title="Tidak ada event yang sesuai" description={hasFilter ? "Coba ubah kata kunci atau hapus filter." : "Event baru tampil setelah disetujui Disperindag."} action={hasFilter ? <ButtonLink href="/events" variant="secondary">Hapus filter</ButtonLink> : undefined} />
+            <EmptyState title="Tidak ada event yang sesuai" description={hasFilter ? "Coba ubah kata kunci atau hapus filter." : "Event baru tampil setelah disetujui Diskoperindag."} action={hasFilter ? <ButtonLink href="/events" variant="secondary">Hapus filter</ButtonLink> : undefined} />
           )}
         </div>
         <Pagination page={page} total={total} pageSize={pageSize} basePath="/events" params={{ ...params, status: filter === "all" ? undefined : filter }} />

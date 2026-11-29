@@ -56,7 +56,7 @@ export default async function HomePage() {
       <section aria-labelledby="kenapa" className="relative isolate py-20 sm:py-28">
         <SectionBg variant="dots-right" />
         <div className="container-page">
-          <Heading kicker="Kenapa MEDAL" title={<span id="kenapa">Lebih mudah tampil,<br className="hidden sm:block" /> lebih jelas prosesnya.</span>} sub="Dirancang untuk pelaku UMKM, penyelenggara, dan Disperindag dalam satu alur yang transparan." />
+          <Heading kicker="Kenapa MEDAL" title={<span id="kenapa">Lebih mudah tampil,<br className="hidden sm:block" /> lebih jelas prosesnya.</span>} sub="Dirancang untuk pelaku UMKM, penyelenggara, dan Diskoperindag dalam satu alur yang transparan." />
           <Bento rows={tiles.slice(0, 3).map((t) => ({ title: t.title, state: t.stateLabel, open: t.open }))} confirmed={top?.confirmed_count ?? 0} capacity={top?.stand_capacity ?? 0} />
         </div>
       </section>
@@ -74,7 +74,7 @@ export default async function HomePage() {
       <section aria-labelledby="event" className="relative isolate py-20 sm:py-28">
         <SectionBg variant="blob-left" />
         <div className="container-page">
-          <Heading kicker="Event pilihan" title={<span id="event">Sedang membuka pendaftaran</span>} sub="Disetujui Disperindag. Sisa stand dihitung dari stand yang sudah dikonfirmasi." action={<PillLink href="/events" tone="light">Semua event</PillLink>} />
+          <Heading kicker="Event pilihan" title={<span id="event">Sedang membuka pendaftaran</span>} sub="Disetujui Diskoperindag. Sisa stand dihitung dari stand yang sudah dikonfirmasi." action={<PillLink href="/events" tone="light">Semua event</PillLink>} />
           {tiles.length ? (
             <RiseGroup className="-mx-4 mt-12 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 [scrollbar-width:none] md:mx-0 md:grid md:grid-cols-2 md:overflow-visible md:px-0 lg:grid-cols-3">
               {tiles.slice(0, 3).map((t) => (
@@ -84,7 +84,7 @@ export default async function HomePage() {
               ))}
             </RiseGroup>
           ) : (
-            <Rise className="mt-12 rounded-[28px] bg-brand-50 p-10 text-center text-[#4c5c54]">Belum ada event yang membuka pendaftaran. Event baru tampil setelah disetujui Disperindag.</Rise>
+            <Rise className="mt-12 rounded-[28px] bg-brand-50 p-10 text-center text-[#4c5c54]">Belum ada event yang membuka pendaftaran. Event baru tampil setelah disetujui Diskoperindag.</Rise>
           )}
         </div>
       </section>

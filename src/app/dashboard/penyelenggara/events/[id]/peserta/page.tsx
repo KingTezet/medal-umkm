@@ -52,8 +52,8 @@ export default async function Page({ params, searchParams }: { params: Promise<{
           <Card key={x.l} className="p-4 sm:p-4"><p className="text-xs text-muted">{x.l}</p><p className="font-semibold text-[22px]">{x.v}</p></Card>
         ))}
       </div>
-      {selected + confirmed > e.stand_capacity && <div className="mb-4"><Notice tone="warning">Jumlah dipilih + dikonfirmasi melebihi kapasitas. Disperindag hanya akan mengesahkan sesuai kuota.</Notice></div>}
-      <Notice tone="info">Anda hanya dapat menyeleksi pendaftar yang berkasnya sudah diverifikasi Disperindag. Nomor stand final ditetapkan oleh Disperindag.</Notice>
+      {selected + confirmed > e.stand_capacity && <div className="mb-4"><Notice tone="warning">Jumlah dipilih + dikonfirmasi melebihi kapasitas. Diskoperindag hanya akan mengesahkan sesuai kuota.</Notice></div>}
+      <Notice tone="info">Anda hanya dapat menyeleksi pendaftar yang berkasnya sudah diverifikasi Diskoperindag. Nomor stand final ditetapkan oleh Diskoperindag.</Notice>
 
       <div className="mt-6"><StatusTabs basePath="" active={tab.key} tabs={TABS.map((t) => ({ key: t.key, label: t.label, count: t.statuses.reduce((n, st) => n + (c[st] ?? 0), 0) }))} /></div>
 
@@ -93,7 +93,7 @@ export default async function Page({ params, searchParams }: { params: Promise<{
                   </div>
                   {canDecide && (
                     <div className="flex flex-wrap gap-2">
-                      {a.status !== "selected_by_organizer" && <ActionDialog action={decideApplicationAction} hidden={{ application_id: a.id, decision: "select" }} trigger="Terima" title="Terima peserta?" description={`${s.business_name} akan diusulkan ke Disperindag untuk pengesahan.`} confirmLabel="Terima" noteLabel="Catatan (opsional)" />}
+                      {a.status !== "selected_by_organizer" && <ActionDialog action={decideApplicationAction} hidden={{ application_id: a.id, decision: "select" }} trigger="Terima" title="Terima peserta?" description={`${s.business_name} akan diusulkan ke Diskoperindag untuk pengesahan.`} confirmLabel="Terima" noteLabel="Catatan (opsional)" />}
                       {a.status !== "waitlisted" && <ActionDialog action={decideApplicationAction} hidden={{ application_id: a.id, decision: "waitlist" }} trigger="Daftar tunggu" triggerVariant="outline" title="Masukkan daftar tunggu?" confirmLabel="Simpan" noteLabel="Catatan (opsional)" />}
                       <ActionDialog action={decideApplicationAction} hidden={{ application_id: a.id, decision: "reject" }} trigger="Tolak" triggerVariant="danger-outline" title="Tolak peserta?" confirmLabel="Tolak" confirmVariant="danger" noteLabel="Alasan penolakan" noteRequired />
                     </div>
@@ -104,7 +104,7 @@ export default async function Page({ params, searchParams }: { params: Promise<{
           })}
         </ul>
       ) : (
-        <EmptyState title="Tidak ada peserta pada tab ini" description={tab.key === "ready" ? `${pendingVerification} pendaftar sedang menunggu verifikasi Disperindag.` : undefined} />
+        <EmptyState title="Tidak ada peserta pada tab ini" description={tab.key === "ready" ? `${pendingVerification} pendaftar sedang menunggu verifikasi Diskoperindag.` : undefined} />
       )}
     </>
   );

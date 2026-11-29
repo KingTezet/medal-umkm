@@ -98,7 +98,7 @@ for (const e of events) {
   const row = {
     organizer_id: org.id, title: e.title, slug,
     summary: `Event contoh (DEMO) di ${e.venue}. Data ini hanya untuk demonstrasi platform MEDAL.`,
-    description: `${e.title} adalah event fiktif untuk demonstrasi alur MEDAL: pendaftaran stand, verifikasi Disperindag, seleksi penyelenggara, hingga penetapan nomor stand.\n\nBukan pengumuman resmi Disperindag Kabupaten Sumedang.`,
+    description: `${e.title} adalah event fiktif untuk demonstrasi alur MEDAL: pendaftaran stand, verifikasi Diskoperindag, seleksi penyelenggara, hingga penetapan nomor stand.\n\nBukan pengumuman resmi Diskoperindag Kabupaten Sumedang.`,
     category: e.category, cover_path: cover, venue_name: e.venue, address: `${e.venue}, Kabupaten Sumedang`, district: e.district,
     starts_at: at(e.start, 9), ends_at: at(e.end, 21), registration_opens_at: at(e.open, 8), registration_closes_at: at(e.close, 23),
     stand_capacity: e.cap, stand_fee: e.fee ?? 0, criteria: ["Usaha berdomisili di Kabupaten Sumedang", "Memiliki NIB atau surat keterangan usaha", "Produk sesuai tema event"],

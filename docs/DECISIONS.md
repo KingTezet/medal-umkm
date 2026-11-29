@@ -4,7 +4,7 @@ Tanggal: 12 November 2026. Default PRD dipakai bila tidak ada arahan lain.
 
 | # | Topik | Keputusan | Alasan |
 |---|---|---|---|
-| 1 | Nama produk | **MEDAL** — Media, Event, Dagang & Lapak; tetap menyebut "UMKM Sumedang · Disperindag" | Permintaan pemilik |
+| 1 | Nama produk | **MEDAL** — Media, Event, Dagang & Lapak; tetap menyebut "UMKM Sumedang · Diskoperindag" | Permintaan pemilik |
 | 2 | Visual | Palet "ijo mahal": emerald/forest gelap + champagne gold di atas ivory; terracotta hanya aksen. Font Fraunces (display) + Plus Jakarta Sans | Permintaan pemilik; tetap selaras token PRD |
 | 3 | Landing mobile | Hero mobile berbentuk link-in-bio (avatar, judul, tumpukan tombol); desktop editorial split + parallax | Permintaan pemilik |
 | 4 | Animasi | `motion` (Framer Motion): reveal on scroll, stagger, parallax, count-up. Hormati `prefers-reduced-motion` | Permintaan pemilik; PRD minta animasi tidak mengganggu |
@@ -21,7 +21,7 @@ Tanggal: 12 November 2026. Default PRD dipakai bila tidak ada arahan lain.
 | 15 | Pembatalan oleh UMKM | Boleh hingga sebelum `confirmed`; pendaftaran `withdrawn` dapat diajukan ulang (baris yang sama dipakai ulang) | PRD §4.1 |
 | 16 | Kategori | Tabel `event_categories` dengan `kind` (`event`/`umkm`), dikelola admin | PRD §12.6 |
 | 17 | Konten publik | `platform_settings` key `hero`, `announcement`, `contact` | PRD §7.3 |
-| 18 | Kontak resmi Disperindag | Placeholder "menunggu konfirmasi" sampai admin mengisi di `/admin/pengaturan` | PRD §25.1 |
+| 18 | Kontak resmi Diskoperindag | Placeholder "menunggu konfirmasi" sampai admin mengisi di `/admin/pengaturan` | PRD §25.1 |
 | 19 | Email transaksional | Belum; notifikasi in-app saja | PRD §16 |
 | 20 | Ekspor | CSV (UTF-8 BOM, anti formula-injection), tanpa NIB/dokumen | PRD §7.2 |
 | 21 | Admin | Hanya lewat `npm run admin:create` (service role, env lokal). Tidak ada UI promosi admin | PRD §13.2 |

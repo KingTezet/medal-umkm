@@ -15,7 +15,7 @@ export default function TermsPage() {
         <ul>
           <li>Pengguna wajib memberikan data yang benar dan dapat dipertanggungjawabkan.</li>
           <li>Satu akun UMKM mengelola satu profil usaha utama.</li>
-          <li>Akun yang melanggar ketentuan dapat ditangguhkan oleh Disperindag.</li>
+          <li>Akun yang melanggar ketentuan dapat ditangguhkan oleh Diskoperindag.</li>
         </ul>
       </section>
       <section>
@@ -23,22 +23,22 @@ export default function TermsPage() {
         <ul>
           <li>Peserta berdomisili usaha di Kabupaten Sumedang dan memiliki NIB atau surat keterangan usaha.</li>
           <li>Satu usaha hanya dapat mendaftar satu kali pada event yang sama.</li>
-          <li>Alur: berkas diterima → verifikasi Disperindag → seleksi penyelenggara → pengesahan dan nomor stand oleh Disperindag.</li>
-          <li>Nomor stand final hanya ditetapkan oleh Disperindag dan bersifat unik per event.</li>
+          <li>Alur: berkas diterima → verifikasi Diskoperindag → seleksi penyelenggara → pengesahan dan nomor stand oleh Diskoperindag.</li>
+          <li>Nomor stand final hanya ditetapkan oleh Diskoperindag dan bersifat unik per event.</li>
           <li>Pendaftaran dapat dibatalkan pemohon sebelum dikonfirmasi.</li>
         </ul>
       </section>
       <section>
         <h2>Pengajuan event</h2>
         <ul>
-          <li>Event hanya tampil di publik setelah disetujui Disperindag.</li>
+          <li>Event hanya tampil di publik setelah disetujui Diskoperindag.</li>
           <li>Penyelenggara wajib melampirkan proposal/izin event dalam format PDF.</li>
-          <li>Penyelenggara hanya dapat menyeleksi pendaftar yang telah diverifikasi Disperindag.</li>
+          <li>Penyelenggara hanya dapat menyeleksi pendaftar yang telah diverifikasi Diskoperindag.</li>
         </ul>
       </section>
       <section>
         <h2>Perubahan ketentuan</h2>
-        <p>Ketentuan ini dapat diperbarui sesuai kebijakan Disperindag. Perubahan penting akan diumumkan melalui platform.</p>
+        <p>Ketentuan ini dapat diperbarui sesuai kebijakan Diskoperindag. Perubahan penting akan diumumkan melalui platform.</p>
       </section>
     </LegalPage>
   );

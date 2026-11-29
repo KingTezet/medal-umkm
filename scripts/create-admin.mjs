@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Provision an Admin Disperindag account securely.
+ * Provision an Admin Diskoperindag account securely.
  * Reads credentials from env (never hardcoded, never committed):
  *   ADMIN_EMAIL, ADMIN_PASSWORD, ADMIN_NAME (optional)
  *   NEXT_PUBLIC_SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY
@@ -8,7 +8,7 @@
  */
 import { createClient } from "@supabase/supabase-js";
 
-const { NEXT_PUBLIC_SUPABASE_URL: url, SUPABASE_SERVICE_ROLE_KEY: key, ADMIN_EMAIL: email, ADMIN_PASSWORD: password, ADMIN_NAME: name = "Admin Disperindag" } = process.env;
+const { NEXT_PUBLIC_SUPABASE_URL: url, SUPABASE_SERVICE_ROLE_KEY: key, ADMIN_EMAIL: email, ADMIN_PASSWORD: password, ADMIN_NAME: name = "Admin Diskoperindag" } = process.env;
 
 if (!url || !key) throw new Error("NEXT_PUBLIC_SUPABASE_URL dan SUPABASE_SERVICE_ROLE_KEY wajib diatur.");
 if (!email || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) throw new Error("ADMIN_EMAIL wajib berupa email valid.");

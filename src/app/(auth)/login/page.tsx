@@ -18,7 +18,7 @@ export default async function LoginPage({ searchParams }: { searchParams: SP }) 
   return (
     <AuthShell title="Selamat datang kembali" description="Masuk untuk mengelola usaha, event, atau verifikasi Anda.">
       <div className="mb-6 space-y-3">
-        {sp.error === "suspended" && <Notice tone="danger">Akun Anda sedang ditangguhkan. Hubungi Disperindag.</Notice>}
+        {sp.error === "suspended" && <Notice tone="danger">Akun Anda sedang ditangguhkan. Hubungi Diskoperindag.</Notice>}
         {sp.error === "link" && <Notice tone="warning">Tautan tidak valid atau sudah kedaluwarsa. Silakan coba lagi.</Notice>}
         {sp.logout && <Notice tone="success">Anda telah keluar.</Notice>}
         {next && <Notice tone="info">Silakan masuk untuk melanjutkan.</Notice>}

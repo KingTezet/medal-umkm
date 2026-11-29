@@ -11,7 +11,7 @@ import { SUMEDANG_DISTRICTS } from "@/lib/constants";
 
 export const metadata: Metadata = {
   title: "Direktori UMKM",
-  description: "Direktori UMKM Kabupaten Sumedang yang telah diverifikasi Disperindag.",
+  description: "Direktori UMKM Kabupaten Sumedang yang telah diverifikasi Diskoperindag.",
 };
 
 type SP = Promise<Record<string, string | string[] | undefined>>;
@@ -25,7 +25,7 @@ export default async function UmkmDirectoryPage({ searchParams }: { searchParams
 
   return (
     <>
-      <PageHero eyebrow="Direktori UMKM" title="Produk lokal Kabupaten Sumedang" description="Profil usaha yang telah diverifikasi Disperindag dan setuju tampil publik. MEDAL bukan marketplace — hubungi pelaku usaha langsung bila kontak tersedia." />
+      <PageHero eyebrow="Direktori UMKM" title="Produk lokal Kabupaten Sumedang" description="Profil usaha yang telah diverifikasi Diskoperindag dan setuju tampil publik. MEDAL bukan marketplace — hubungi pelaku usaha langsung bila kontak tersedia." />
       <section className="container-page py-8 sm:py-10">
         <FilterBar q={params.q} placeholder="Cari nama usaha atau produk" activeCount={activeCount}>
           <FilterSelect label="Kategori" name="category" defaultValue={params.category} options={[{ value: "", label: "Semua kategori" }, ...categories.map((c) => ({ value: c.name, label: c.name }))]} />

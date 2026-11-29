@@ -26,14 +26,14 @@ export default async function OrganizerHome() {
       {org && org.verification_status !== "verified" && (
         <div className="mb-6">
           <Notice tone={org.verification_status === "rejected" ? "danger" : "warning"} title={`Profil organisasi: ${VERIFICATION_STATUS[org.verification_status].label}`}>
-            {org.verification_note ?? "Lengkapi profil dan unggah dokumen legal. Pengajuan event aktif setelah profil diverifikasi Disperindag."}{" "}
+            {org.verification_note ?? "Lengkapi profil dan unggah dokumen legal. Pengajuan event aktif setelah profil diverifikasi Diskoperindag."}{" "}
             <Link className="font-semibold underline" href="/dashboard/penyelenggara/profil">Buka profil</Link>
           </Notice>
         </div>
       )}
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 [&>*:last-child]:col-span-2 sm:[&>*:last-child]:col-span-1">
         <StatCard accent label="Total event" value={list.length} icon={<CalendarDays className="size-5" />} />
-        <StatCard label="Siap diseleksi" value={toSelect} hint="Pendaftar terverifikasi Disperindag" icon={<ClipboardCheck className="size-5" />} />
+        <StatCard label="Siap diseleksi" value={toSelect} hint="Pendaftar terverifikasi Diskoperindag" icon={<ClipboardCheck className="size-5" />} />
         <StatCard label="Peserta dikonfirmasi" value={confirmed} icon={<UsersRound className="size-5" />} />
       </div>
       <Card className="mt-8">
@@ -54,7 +54,7 @@ export default async function OrganizerHome() {
             ))}
           </ul>
         ) : (
-          <div className="mt-4"><EmptyState title="Belum ada event terbit" description="Ajukan event Anda untuk ditinjau Disperindag." action={<ButtonLink href="/dashboard/penyelenggara/events/new">Ajukan event</ButtonLink>} /></div>
+          <div className="mt-4"><EmptyState title="Belum ada event terbit" description="Ajukan event Anda untuk ditinjau Diskoperindag." action={<ButtonLink href="/dashboard/penyelenggara/events/new">Ajukan event</ButtonLink>} /></div>
         )}
       </Card>
     </>
