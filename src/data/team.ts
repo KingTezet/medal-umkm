@@ -25,8 +25,9 @@ export const TEAM: TeamMember[] = [
 /** Pencipta aplikasi (pengembangan teknis). */
 export const CREATOR = {
   name: "Moch Sugih Nugraha",
-  role: "Perancang & pengembang sistem · NATA Space",
-  photo: "/images/team/creator-sugih.webp",
+  role: "Pencipta · Perancang & pengembang sistem",
+  focus: "Merancang dan membangun aplikasi MEDAL lewat NATA Space: tampilan, server, database, dan alur verifikasi.",
+  photo: "/images/team/sugih.jpg",
   portfolio: "https://www.mochsugihnugraha.my.id/",
   instagram: "https://www.instagram.com/sugihnugrahaa/",
   instagramHandle: "sugihnugrahaa",
