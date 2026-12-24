@@ -21,3 +21,13 @@ export const TEAM: TeamMember[] = [
   { name: "Salma Nabila", npm: "", photo: "/images/team/salma.jpg", role: "Analis Data & Penulis Laporan", focus: "Mengolah hasil survei dan wawancara, menyusun temuan, serta menulis laporan akhir kelompok." },
   { name: "Tiara Cantika", npm: "", photo: "/images/team/tiara.jpg", role: "Konsep Produk & Presentasi", focus: "Merumuskan konsep dan mockup MEDAL dari temuan riset, serta menyiapkan materi presentasi dan publikasi." },
 ];
+
+/** Pencipta aplikasi (pengembangan teknis). */
+export const CREATOR = {
+  name: "Moch Sugih Nugraha",
+  role: "Perancang & pengembang sistem · NATA Space",
+  photo: "/images/team/creator-sugih.webp",
+  portfolio: "https://www.mochsugihnugraha.my.id/",
+  instagram: "https://www.instagram.com/sugihnugrahaa/",
+  instagramHandle: "sugihnugrahaa",
+} as const;
