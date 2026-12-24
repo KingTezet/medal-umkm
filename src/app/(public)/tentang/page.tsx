@@ -111,6 +111,38 @@ export default async function AboutPage() {
               </RiseItem>
             ))}
           </RiseGroup>
+          <Rise className="mx-auto mt-6 max-w-[760px]">
+            <figure className="flex items-center gap-4 rounded-[24px] bg-white p-3 ring-1 ring-black/[0.06] sm:gap-6 sm:p-4">
+              <div className="relative aspect-[3/4] w-[112px] shrink-0 overflow-hidden rounded-[16px] bg-brand-50 sm:w-[150px]">
+                <Image src={CREATOR.photo} alt={`Foto ${CREATOR.name}`} fill sizes="(min-width: 640px) 150px, 112px" className="object-cover" />
+              </div>
+              <figcaption className="min-w-0">
+                <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-brand-700">Pencipta</p>
+                <a href={CREATOR.portfolio} target="_blank" rel="noopener noreferrer" className="group display mt-1 inline-flex items-center gap-1 text-[17px] font-semibold tracking-[-0.01em] text-brand-950 hover:text-brand-700 sm:text-[20px]">
+                  {CREATOR.name}
+                  <ArrowUpRight aria-hidden className="size-4 shrink-0 text-muted transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-brand-700" />
+                  <span className="sr-only"> (portofolio, buka di tab baru)</span>
+                </a>
+                <p className="mt-0.5 text-[14px] text-[#5b6b63]">{CREATOR.role}</p>
+                <div className="mt-3 flex flex-wrap gap-2">
+                  <a href={CREATOR.portfolio} target="_blank" rel="noopener noreferrer" className="inline-flex h-9 items-center gap-1.5 rounded-full bg-white px-3.5 text-[13px] font-medium text-brand-950 ring-1 ring-black/[0.08] transition-colors hover:text-brand-700 hover:ring-brand-300">
+                    <Globe aria-hidden className="size-4 text-brand-700" />
+                    Portofolio
+                    <span className="sr-only"> (buka di tab baru)</span>
+                  </a>
+                  <a href={CREATOR.instagram} target="_blank" rel="noopener noreferrer" className="inline-flex h-9 items-center gap-1.5 rounded-full bg-white px-3.5 text-[13px] font-medium text-brand-950 ring-1 ring-black/[0.08] transition-colors hover:text-brand-700 hover:ring-brand-300">
+                    <svg aria-hidden viewBox="0 0 24 24" className="size-4 text-brand-700" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                      <rect x="3" y="3" width="18" height="18" rx="5" />
+                      <circle cx="12" cy="12" r="4" />
+                      <circle cx="17.5" cy="6.5" r="0.9" fill="currentColor" stroke="none" />
+                    </svg>
+                    Instagram
+                    <span className="sr-only"> @{CREATOR.instagramHandle} (buka di tab baru)</span>
+                  </a>
+                </div>
+              </figcaption>
+            </figure>
+          </Rise>
         </div>
       </section>
 
